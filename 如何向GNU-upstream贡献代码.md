@@ -58,8 +58,8 @@ This patch is xxx. -> patch的解释说明内容
 git send-email outgoing/* --to gcc-patches@gcc.gnu.org --cc kito.cheng@gmail.com --cc andrew@sifive.com --cc ***
 ```
 
-      gcc邮件列表：gcc-patches@gcc.gnu.org
-      binutils邮件列表： binutils@sourceware.org
+gcc邮件列表：gcc-patches@gcc.gnu.org
+binutils邮件列表： binutils@sourceware.org
 
 5. 发送的patch可以在GNU的pipermail中查看,可以参考其他人的patch格式：
 
