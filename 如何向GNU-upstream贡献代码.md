@@ -16,7 +16,7 @@
       git format-patch -3 --cover-letter
 ```
 
-此时outgoing目录下会生成4个`.patch`结尾的文件，我们需要对每个patch补充说明与Changelog信息,Changelog信息可以通过contrib/mklog.py脚本来生成模板——
+&emsp; &emsp;此时outgoing目录下会生成4个`.patch`结尾的文件，我们需要对每个patch补充说明与Changelog信息,Changelog信息可以通过contrib/mklog.py脚本来生成模板——
 
 ```
       ./../contrib/mklog.py 0003-RISC-V-Add-testcases-for-ZCA-and-ZCF.patch
@@ -28,7 +28,7 @@
     >>   (s_riscv_option):
 ```
 
-将模板复制粘贴到patch文件中，补充必要的说明即可,例如：
+ &emsp; &emsp;将模板复制粘贴到patch文件中，补充必要的说明即可,例如：
 
 ```
 Subject: [PATCH 1/3] RISC-V: xxx. -> patch的标题，通常与commit相同。
@@ -58,17 +58,17 @@ This patch is xxx. -> patch的解释说明内容
 git send-email outgoing/* --to gcc-patches@gcc.gnu.org --cc kito.cheng@gmail.com --cc andrew@sifive.com --cc ***
 ```
 
-   gcc邮件列表：gcc-patches@gcc.gnu.org
+ &emsp; &emsp;gcc邮件列表：gcc-patches@gcc.gnu.org
 
-   binutils邮件列表： binutils@sourceware.org
+ &emsp; &emsp;binutils邮件列表： binutils@sourceware.org
 
 5. 发送的patch可以在GNU的pipermail中查看,可以参考其他人的patch格式：
 
-gcc patches: https://gcc.gnu.org/pipermail/gcc-patches/
+ &emsp; &emsp;gcc patches: https://gcc.gnu.org/pipermail/gcc-patches/
 
-binutils patches: https://sourceware.org/pipermail/binutils/
+ &emsp; &emsp;binutils patches: https://sourceware.org/pipermail/binutils/
 
-6. 当收到邮件对patch修改后，需要将**Subject: [PATCH]**更新版本号变为**Subject: [V2 PATCH]**,再次更新变为**Subject: [V3 PATCH]**，此时只需要使用`git send-email patches`单独发送修改的patch即可,例如我们只修改了0003-*-*.patch
+6. 当收到邮件对patch修改后，需要将**"Subject: [PATCH]"**更新版本号修改为**"Subject: [V2 PATCH]"**,再次更新修改为**"Subject: [V3 PATCH]"**，此时只需要使用`git send-email patches`单独发送修改的patch即可,例如我们只修改了0003-*-*.patch
 
 ```
 git send-email outgoing/0003-*-*.patch --to gcc-patches@gcc.gnu.org --cc kito.cheng@gmail.com --cc andrew@sifive.com --cc ***
@@ -76,8 +76,8 @@ git send-email outgoing/0003-*-*.patch --to gcc-patches@gcc.gnu.org --cc kito.ch
 
 7. 最终Maintainer接受patch并合并后，可以在upstream的git中看到自己的commit:
 
-gcc git upstream: https://gcc.gnu.org/git/?p=gcc.git;a=summary
+ &emsp; &emsp;gcc git upstream: https://gcc.gnu.org/git/?p=gcc.git;a=summary
 
-binutils git upstream: https://sourceware.org/git/?p=binutils-gdb.git;a=summary
+ &emsp; &emsp;binutils git upstream: https://sourceware.org/git/?p=binutils-gdb.git;a=summary
 
-欢迎交流!
+### 欢迎交流!
